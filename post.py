@@ -24,7 +24,7 @@ took = 0
 
 ts = time.time()                                # get current time
 for i in range(MILLION):                        # for loop until million
-    combination = salt + str(i)                 # in the source, b uses salt and number. we will do the same here
+    combination = salt + str(i)                 # in the source, am uses salt and number. we will do the same here
     encode = combination.encode('utf-8')        # encoding
     hashObj = hashlib.sha256(encode)            # sha256 algo
     hexHash = hashObj.hexdigest()               # joining hexes similar to the function in source
